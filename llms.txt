@@ -80,6 +80,7 @@ https://agents-repo.org/packages/maiconfz/hard-to-swallow-pills.md
 https://agents-repo.org/packages/maiconfz/interview-project-security.md
 https://agents-repo.org/packages/maiconfz/issue-creation-and-explorer.md
 https://agents-repo.org/packages/maiconfz/job-search-tools.md
+https://agents-repo.org/packages/maiconfz/narrative-rpg-starter.md
 https://agents-repo.org/packages/maiconfz/personal-purchasing-power.md
 https://agents-repo.org/packages/maiconfz/plan-refiner.md
 https://agents-repo.org/packages/maiconfz/project-ai-guide.md
@@ -91,5 +92,6 @@ https://agents-repo.org/packages/maiconfz/roast-my-project.md
 https://agents-repo.org/packages/maiconfz/saas-audit.md
 https://agents-repo.org/packages/maiconfz/saas-next-steps.md
 https://agents-repo.org/packages/maiconfz/skill-security-audit.md
+https://agents-repo.org/packages/maiconfz/society-simulator.md
 https://agents-repo.org/packages/maiconfz/xgh.md
 
