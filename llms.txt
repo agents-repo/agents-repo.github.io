@@ -64,6 +64,7 @@ https://agents-repo.org/docs/using-the-catalog.md
 https://agents-repo.org/packages/agents-repo/agents-repo-package-creation.md
 https://agents-repo.org/packages/agents-repo/hello-agent.md
 https://agents-repo.org/packages/maiconfz/ai-first-project-readiness.md
+https://agents-repo.org/packages/maiconfz/caching-strategy-audit.md
 https://agents-repo.org/packages/maiconfz/chorume.md
 https://agents-repo.org/packages/maiconfz/consulting-employer-check.md
 https://agents-repo.org/packages/maiconfz/consulting-reputation-audit.md
@@ -71,19 +72,24 @@ https://agents-repo.org/packages/maiconfz/context-token-reduction.md
 https://agents-repo.org/packages/maiconfz/dependency-upgrade-orchestrator.md
 https://agents-repo.org/packages/maiconfz/dev-emocionado.md
 https://agents-repo.org/packages/maiconfz/feature-exploration-planner.md
+https://agents-repo.org/packages/maiconfz/fix-and-doc.md
 https://agents-repo.org/packages/maiconfz/github-interactive-issue-implementation-planner.md
 https://agents-repo.org/packages/maiconfz/github-issue-implementation-planner.md
 https://agents-repo.org/packages/maiconfz/github-pr-review-triage.md
 https://agents-repo.org/packages/maiconfz/hard-to-swallow-pills.md
+https://agents-repo.org/packages/maiconfz/interview-project-security.md
 https://agents-repo.org/packages/maiconfz/issue-creation-and-explorer.md
 https://agents-repo.org/packages/maiconfz/job-search-tools.md
+https://agents-repo.org/packages/maiconfz/personal-purchasing-power.md
 https://agents-repo.org/packages/maiconfz/plan-refiner.md
+https://agents-repo.org/packages/maiconfz/project-ai-guide.md
 https://agents-repo.org/packages/maiconfz/pt-it-tax-models.md
 https://agents-repo.org/packages/maiconfz/recruiting-tools.md
 https://agents-repo.org/packages/maiconfz/refactor-or-trash.md
 https://agents-repo.org/packages/maiconfz/review-fix-ship.md
 https://agents-repo.org/packages/maiconfz/roast-my-project.md
 https://agents-repo.org/packages/maiconfz/saas-audit.md
+https://agents-repo.org/packages/maiconfz/saas-next-steps.md
 https://agents-repo.org/packages/maiconfz/skill-security-audit.md
 https://agents-repo.org/packages/maiconfz/xgh.md
 
